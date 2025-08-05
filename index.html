@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bizora - Plataforma IA para PMEs</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f6f8;
+    color: #333;
+  }
+  header {
+    background: #1b3a57;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  .container {
+    display: flex;
+    min-height: 100vh;
+  }
+  nav {
+    background: #244a6b;
+    min-width: 220px;
+    padding: 1rem;
+    color: white;
+  }
+  nav h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-radius: 5px;
+  }
+  nav a:hover {
+    background: #2d5b87;
+  }
+  main {
+    flex: 1;
+    padding: 1rem;
+    background: #f5f6f8;
+  }
+  .card {
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  .title {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+    }
+    nav {
+      min-width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Bizora - Plataforma IA para PMEs</h1>
+</header>
+
+<div class="container">
+  <nav>
+    <h2>Menu</h2>
+    <a href="#dashboard">📊 Dashboard</a>
+    <a href="#clientes">👥 Clientes</a>
+    <a href="#campanhas">💬 Campanhas</a>
+    <a href="#financeiro">💰 Financeiro</a>
+    <a href="#produtos">📂 Produtos/Serviços</a>
+    <a href="#agenda">📅 Agenda</a>
+    <a href="#cartoes">💳 Cartões Fidelidade</a>
+    <a href="#admin">🔑 Admin</a>
+    <a href="#logout">🚪 Sair</a>
+  </nav>
+
+  <main>
+    <section id="dashboard" class="card">
+      <div class="title">📊 Dashboard Geral</div>
+      <p>[Placeholder gráfico vendas]</p>
+      <p>[Placeholder gráfico despesas]</p>
+      <p>[Placeholder gráfico redes sociais]</p>
+    </section>
+
+    <section id="clientes" class="card">
+      <div class="title">👥 Clientes</div>
+      <p>Lista de clientes + Sugestões IA</p>
+      <button>Gerar QR Code Fidelização</button>
+    </section>
+
+    <section id="campanhas" class="card">
+      <div class="title">💬 Campanhas</div>
+      <p>WhatsApp + Instagram/Facebook + Banners</p>
+    </section>
+
+    <section id="financeiro" class="card">
+      <div class="title">💰 Financeiro</div>
+      <p>Upload faturas + Gráfico despesas</p>
+    </section>
+
+    <section id="produtos" class="card">
+      <div class="title">📂 Produtos/Serviços</div>
+      <p>Upload tabela preços + Lista de produtos</p>
+    </section>
+
+    <section id="agenda" class="card">
+      <div class="title">📅 Agenda</div>
+      <p>Calendário + Marcações</p>
+    </section>
+
+    <section id="cartoes" class="card">
+      <div class="title">💳 Cartões Fidelidade</div>
+      <p>QR Code + Pontos + Serviços</p>
+    </section>
+
+    <section id="admin" class="card">
+      <div class="title">🔑 Admin</div>
+      <p>Lista utilizadores + Estatísticas site</p>
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
